@@ -106,6 +106,10 @@ export const ui = {
   footer: {
     note: { en: 'Built for CS students — one clear step at a time.', my: 'CS ကျောင်းသား/သူများအတွက် — ရှင်းလင်းတဲ့ ခြေလှမ်းတစ်ခုချင်းစီနဲ့။' },
     sub: { en: 'You can do this.', my: 'သင် လုပ်နိုင်ပါတယ်။' },
+    creator: {
+      en: 'Built by Siss Paing Phyoe (Su Mo Gyi)',
+      my: 'Siss Paing Phyoe (Su Mo Gyi) မှ ဖန်တီးသည်',
+    },
   },
   common: {
     minutes: { en: 'min', my: 'မိနစ်' },

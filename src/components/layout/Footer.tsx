@@ -13,6 +13,7 @@ export function Footer() {
             {pick(ui.footer.note, lang)}
           </p>
           <p className="text-sm text-muted mt-1">{pick(ui.footer.sub, lang)}</p>
+          <p className="text-xs text-faint mt-2">{pick(ui.footer.creator, lang)}</p>
         </div>
         <p className="text-sm text-faint flex items-center gap-1.5">
           <span>Made with</span>
